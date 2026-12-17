@@ -1,0 +1,11 @@
+{
+  "name": "little-torben",
+  "owner": { "name": "cwooley" },
+  "plugins": [
+    {
+      "name": "little-torben",
+      "source": "./",
+      "description": "A tiny Bouvier des Flandres who sits above your prompt and watches you code"
+    }
+  ]
+}

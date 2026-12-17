@@ -1,0 +1,1 @@
+{ "name": "little-torben", "version": "0.1.0", "description": "A tiny Bouvier des Flandres who sits above your prompt and watches you code", "types": "./types/index.d.ts" }
